@@ -48,6 +48,6 @@ Anotei/
 Em desenvolvimento.
 
 ## Autor
-S
 
-Desenvolvido por [Seu nome].
+
+Desenvolvido por [Samuel Castro].
