@@ -50,4 +50,4 @@ Em desenvolvimento.
 ## Autor
 
 
-Desenvolvido por [Samuel Castro].
+Desenvolvido por Samuel Castro.
