@@ -24,24 +24,6 @@ simples, intuitiva e responsiva para auxiliar no controle financeiro de pequenos
 - CSS3
 - JavaScript
 
-## Estrutura do projeto
-
-```text
-Anotei/
-├── css/
-│   ├── global.css
-│   ├── dashboard.css
-│   ├── clientes.css
-│   └── ...
-├── js/
-│   ├── ...
-├── dashboard.html
-├── clientes.html
-├── produtos.html
-├── dividas.html
-├── pagamento.html
-└── README.md
-```
 
 ## Status do projeto
 
