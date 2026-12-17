@@ -1,0 +1,130 @@
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(4px);
+    z-index: 10;
+    display: none;
+}
+
+
+
+.button-new-client{
+    background-color: var(--logo-color);
+    padding: 1.3rem 2.5rem;
+    border-radius: 0.8rem;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    color: #fff;
+    cursor: pointer;
+    transition: tranform 0.25s ease;
+}
+
+.button-new-client:hover{
+    transform: scale(1.1);
+}
+
+
+.search-container .busca {
+    padding: 1rem 3rem ;
+    margin-top: 3rem;
+    width: 25%;
+    border: 0.1rem solid #e5e5e5;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    outline:none;
+}
+
+.busca::placeholder{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+}
+
+.busca:focus{
+    border-color: var(--logo-color)
+}
+
+.cadastro {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 25%;
+    max-width: 50rem;
+    background-color: #fff;
+    padding: 0.5rem;
+    border-radius: 10px;
+    display: none;
+    z-index: 11;
+}
+
+.cadastro-titulo {
+    margin: 2rem 1rem;   
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.cadastro-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.campo input {
+    padding: 0.8rem;
+    width: 95%;
+}
+
+
+.campo input:focus{
+    border-color: var(--logo-color)
+}
+
+
+.campo label{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.salvar{
+    display: flex;
+    justify-content: end;
+    gap: 1rem;
+
+}
+
+.btn-save{
+    background-color: var(--logo-color);
+    padding: 1rem 2rem;
+    border-radius: 0.8rem;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.btn-cancel{
+    background-color: #fff;
+    padding: 1rem 2rem;
+    border-radius: 0.8rem;
+    border: 0.2rem solid #e5e5e5;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    color: black
+}
+
+
+
+

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes</title>
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="css/clientes.css">
+
+</head>
+<body>
+    <!--Aqui faz o efeito overlay-->
+    <div id="overlay" class="overlay"></div>
+    <!--Aqui Acaba o efeito overlay-->
+
+
+     <div class="container ">
+
+     <!--Aqui é o menu-->   
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <h1>Anotei</h1>
+        </div>           
+            <nav class="navigation">
+                <ul class="list">
+                    <li class="list-item"><a href="dashboard.html">Dashboard</a></li>
+                    <li class="list-item"><a href="clientes.html">Clientes</a></li>
+                    <li class="list-item"><a href="produtos.html">Produtos</a></li>
+                    <li class="list-item"><a href="dividas.html">Dívidas</a></li>
+                    <li class="list-item"><a href="pagamento.html">Pagamentos</a></li>
+                </ul>
+            </nav>
+    </aside>
+    <!--Aqui acaba o menu-->  
+
+
+     <main class="main-container">
+        <!--Aqui é titulo e descrição da página-->
+        <section class="description-container">
+            <div class="description">
+            <h2>Clientes</h2>
+            <p>Quem compra fiado na sua loja</p>
+            </div>
+        <!--Aqui acaba o titulo e descrição da página-->
+
+            <!--Aqui é o botão pra registar um cliente-->
+             <a id="button-new-client" class="button-new-client" href="">Novo cliente</a>
+            
+        </section>
+
+
+        <div class="search-container">
+            <!--aqui é pra buscar um cliente-->
+            <form action="/buscar" method="get">
+                <label for="busca"></label>
+                <input class="busca" 
+                type="text"
+                id="busca"
+                name="q"
+                placeholder="Buscar por nome ou telefone"
+                required
+                />
+                <button type="submit"></button>
+            </form>
+             
+        </section>
+
+         <section class="transactions">
+            <div class="transactios-container">
+                <!--aqui é a tabela de clientes-->
+                <table>
+                    <tbody>
+                         <tr>
+                            <td class="table-type">Nome</td>
+                            <td class="table-type">Telefone</td>
+                            <td class="table-type">Valor que deve</td>
+                        </tr>
+                        <tr>
+                            <td class="table-date"> <span>Samuel Castro </span> </td>
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span>R$ 15,00</span></th>
+                        </tr>
+                        <tr>
+                            <td class="table-date"> <span>Thays Milena</span> </td>
+                            <td class="table-client"><span>(11) 9865502541</span></td>
+                            <td class="table-value"> <span>R$ 20,00</span> </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+        <!--Aqui é o modal que abre pós o clique para cadastrar clientes-->
+    <section id="cadastro" class="cadastro">
+
+    <p class="cadastro-titulo">Cadastrar Cliente</p>
+
+    <form class="cadastro-form" action="/enviar">
+
+        <div class="campo">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+        </div>
+
+        <div class="campo">
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" required>
+        </div>
+
+        <div class="salvar">
+        <a class="btn-cancel" href="">Cancelar</a>
+        <a class="btn-save" id="btn-save" href="">Salvar</a>
+        </div>
+    </form>
+
+</section> 
+
+     </main>
+     </div>
+     <script src="/js/funcionalidades.js"></script>
+</body>
+</html>

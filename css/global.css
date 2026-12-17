@@ -1,0 +1,153 @@
+html {
+    font-size: 62.5%;
+} 
+:root{
+    --primary-color:#ffff;
+    --logo-color:#087564;
+    --title-color:#202630;
+    --list-color:#626776;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 30rem;
+    min-width: 30rem;
+    box-sizing: border-box;
+    height: 100vh;
+    background-color: var(--primary-color);
+    padding: 3rem 2rem;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom:2.5rem ;
+    margin-left: 2rem;
+}
+
+.logo-icon{
+    width: 4.4rem;
+    height: 4.4rem;
+    background-color:var(--logo-color) ;
+    border-radius: 1.2rem;
+}
+
+.logo h1{
+    font-size: 2.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--title-color);
+}
+
+nav{
+    margin-left: 2rem;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav a{
+    display: block;
+    text-decoration: none;
+    color:var(--list-color);
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 1.6rem;
+    border-radius: 1.2rem;
+    margin-bottom: 0.8rem;
+}
+
+nav ul li a:hover{
+    background-color: #E5F2EF;
+    color: #086B5A;
+    font-weight: bold;
+}
+
+
+
+.main-container{
+   flex: 1;
+   padding: 3rem;
+   background-color: #e5e5e5;
+   height: 100vh;
+   
+}
+
+.description-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.description{
+    display: block;
+}
+
+.description h2{
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.description p{
+    font-size: 1.4rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #777;
+    padding-top: 0.7rem;
+}
+
+
+table{
+    border-collapse:collapse ;
+    width: 100%;
+    margin-top: 2rem;
+    background-color: #fff;
+    border-radius: 1.2rem;
+    box-sizing: border-box;
+}
+
+table thead th{
+    padding: 1.5rem;
+    font-size: 1.4rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+table td, table th{
+    border-bottom: 0.1rem solid #ccc;
+    padding: 1.7rem ; 
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+}
+
+
+.table-type{
+    color: #777;
+    background-color: #eee;
+}
+
+.verde{
+    background: #E6F6EC;
+    color: #2a6d4b;
+    display: inline-block;
+    padding: 0.4rem;
+    border-radius: 2rem;
+
+}
+.vermelho {
+    background: #FFEBEB;
+    color: #B83A36;
+    display: inline-block;
+    padding: 0.4rem;
+    border-radius: 2rem;
+}

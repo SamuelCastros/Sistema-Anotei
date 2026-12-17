@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="css/produtos.css">
+
+</head>
+<body>
+
+    <!--Aqui faz o efeito overlay-->
+    <div id="overlay" class="overlay"></div>
+    <!--Aqui Acaba o efeito overlay-->
+    
+     <div class="container ">
+    <aside class="sidebar">
+
+        <!--logo-->
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <h1>Anotei</h1>
+        </div>           
+
+            <!--menu-->
+            <nav class="navigation">
+                <ul class="list">
+                    <li class="list-item"><a href="dashboard.html">Dashboard</a></li>
+                    <li class="list-item"><a href="clientes.html">Clientes</a></li>
+                    <li class="list-item"><a href="produtos.html">Produtos</a></li>
+                    <li class="list-item"><a href="dividas.html">Dívidas</a></li>
+                    <li class="list-item"><a href="pagamento.html">Pagamentos</a></li>
+                </ul>
+            </nav>
+    </aside>
+
+     <main class="main-container">
+        <section class="description-container">
+
+            <!--descrição e título-->
+            <div class="description">
+            <h2>Produtos</h2>
+            <p>Itens que você vende</p>
+            </div>
+
+            <!--botão add novo produto-->
+             <a id="button-new-product" class="button-new-product" href="">Novo Produto</a>
+
+        </section>
+
+        <!--Buscar produto-->
+        <div class="search-container">
+            <form action="/buscar" method="get">
+                <label for="busca"></label>
+                <input 
+                type="text"
+                id="busca"
+                name="q"
+                placeholder="Buscar produto"
+                required
+                />
+                <button type="submit"></button>
+            </form>
+        </div>
+
+
+         <section class="transactions">
+            <div class="transactios-container">
+                <!--Tabela-->
+                <table>
+                    <tbody>
+                         <tr>
+                            <td class="table-type">Produto</td>
+                            <td class="table-type">Preço</td>
+                        </tr>
+                        <tr>
+                            <td class="table-date"> <span>Açucar 1kg</span> </td>
+                            <td class="table-client"> <span>R$ 25,00</span> </td>
+                        </tr>
+                        <tr>
+                            <td class="table-date"> <span>Óleo de Soja</span> </td>
+                            <td class="table-client"><span>R$ 10,00</span></td>
+                            
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+  <!--Aqui é o modal que abre pós o clique para cadastrar clientes-->
+    <section id="cadastro" class="cadastro">
+
+    <p class="cadastro-titulo">Cadastrar Produto</p>
+
+    <form class="cadastro-form" action="/enviar">
+
+        <div class="campo">
+            <label for="nomeProduto">Nome do Produto</label>
+            <input placeholder="Ex: Arroz 5kg" type="text" id="nomeProduto" class="nameProduct" name="nomeProduto" required>
+        </div>
+
+        <div class="campo">
+            <label for="preco">Preço</label>
+            <input placeholder="0,00" type="text" id="preco" class="preco" name="preco" required>
+        </div>
+
+        <div class="salvar">
+        <a class="btn-cancel" href="">Cancelar</a>
+        <a class="btn-save" id="btn-save" href="">Salvar</a>
+        </div>
+    </form>
+
+</section> 
+
+     </main>
+     </div>
+     <script src="/js/funcionalidades.js"></script>
+</body>
+</html>

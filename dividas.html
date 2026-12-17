@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dívidas</title>
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="css/dividas.css">
+
+</head>
+
+
+<body>
+     
+    <!--Aqui faz o efeito overlay-->
+    <div id="overlay" class="overlay"></div>
+    <!--Aqui Acaba o efeito overlay-->
+
+     <div class="container ">
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <h1>Anotei</h1>
+        </div>           
+            <nav class="navigation">
+                <ul class="list">
+                    <li class="list-item"><a href="dashboard.html">Dashboard</a></li>
+                    <li class="list-item"><a href="clientes.html">Clientes</a></li>
+                    <li class="list-item"><a href="produtos.html">Produtos</a></li>
+                    <li class="list-item"><a href="dividas.html">Dívidas</a></li>
+                    <li class="list-item"><a href="pagamento.html">Pagamentos</a></li>
+                </ul>
+            </nav>
+    </aside>
+     <main class="main-container">
+        <section class="description-container">
+            <div class="description">
+            <h2>Dívidas</h2>
+            <p>Acompanhe o saldo de cada compra</p>
+            </div>
+
+             <a id="button-divida" class="button-new-client" href="">Registar nova dívida</a>
+
+        </section>
+        <div class="search-container">
+            <form action="/buscar" method="get">
+                <label for="busca"></label>
+                <input 
+                type="text"
+                id="busca"
+                name="q"
+                placeholder="Buscar por cliente ou produto"
+                required
+                />
+                <button type="submit"></button>
+            </form>
+            
+
+            <label for="cidade"></label>
+            <select id="cidade" name="cidade">
+                <option value="" selected  disabled>Todos os Status</option>
+                 <option value="pendente" >Pendente</option>
+                  <option value="parcial">Parcial</option>
+                 <option value="pago">Pago</option>
+</select>
+
+
+        </div>
+
+         <section class="transactions">
+            <div class="transactios-container">
+                <table>
+                    <tbody>
+                         <tr>
+                            <td class="table-type">Cliente</td>
+                            <td class="table-type">Produto</td>
+                            <td class="table-type">Qtd.</td>
+                            <td class="table-type">Total</td>
+                            <td class="table-type">Pago</td>
+                            <td class="table-type">Saldo</td>
+                            <td class="table-type">Data</td>
+                            <td class="table-type">Status</td>
+                        </tr>
+                        <tr>
+                            <td class="table-date"> <span>Samuel Castro </span> </td>
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span>R$ 15,00</span></th>
+                            <td class="table-date"> <span>Samuel Castro </span> </td>
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span>R$ 15,00</span></th>   
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span class="verde">R$ 15,00</span></th>  
+                                
+                        </tr>
+                        <tr>
+                            <td class="table-date"> <span>Samuel Castro </span> </td>
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span>R$ 15,00</span></th>
+                            <td class="table-date"> <span>Samuel Castro </span> </td>
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span>R$ 15,00</span></th>   
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span class="vermelho">R$ 15,00</span></th>  
+                        </tr>
+                        <tr>
+                            <td class="table-date"> <span>Samuel Castro </span> </td>
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span>R$ 15,00</span></th>
+                            <td class="table-date"> <span>Samuel Castro </span> </td>
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span>R$ 15,00</span></th>   
+                            <td class="table-client"> <span>(11) 9127555021</span> </td>
+                            <td class="table-value"> <span class="laranja">R$ 15,00</span></th>  
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+        <!--Aqui é o modal que abre pós o clique para cadastrar divida-->
+    <section id="registroDivida" class="registroDivida">
+
+    <p class="registro-titulo">Registrar Pagamento</p>
+
+    <form class="registro-form" >
+
+        <div class="campo-registro">
+            <label for="cliente">Cliente</label>
+            <select id="cliente" name="cliente">
+                <option value="" disabled selected>Selecione um Cliente</option>
+                 <option value="1">Maria Souza</option>
+            </select>
+        </div>
+
+        <div class="campo-registro">
+            <label for="divida">Dívida</label>
+             <select id="divida" name="divida">
+                <option value="" disabled selected>Selecione uma Dívida</option>
+                 <option value="1">Arroz 5kg - 15/12/2026</option>
+            </select>
+        </div>
+
+        <div class="resumo-dividas">
+            <div class="valor-total-container">
+                <p class="valor-total-text">Valor Total</p>
+                <p class="valor-total-price">R$ 57,80</p>
+            </div>
+
+            <div class="valor-pago-container">
+                <p class="valor-pago-text">Já Pago</p>
+                <p class="valor-pago-price">R$ 0,00</p>
+            </div>
+
+            <div class="saldo-restante-container">
+                <p class="saldo-restante-text">Saldo Restante</p>
+                <p class="saldo-restante-price">R$ 57,80</p>
+            </div>
+
+        </div>
+
+        <div class="input-registro">
+            <div class="input-valor-pago">
+                <label for="valor-pago">Valor Pago</label>
+                <input type="text" placeholder="R$ 0,00" id="valor-pago" name="valor-pago">
+            </div>
+
+            <div class="input-data-pagamento">
+                <label for="data-pagamento">Data pagamento</label>
+                <input type="date"  id="data-pagamento" name="data-pagamento">
+            </div>
+
+            <div class="input-observacao">
+                <label for="input-observacao">Observação (Opcional) </label>
+                <textarea name="input-observacao" id="input-observacao"></textarea>
+            </div>
+
+        </div>
+
+        <div class="salvar">
+        <a class="btn-cancel" href="">Cancelar</a>
+        <a class="btn-save" id="btn-confirmar-pagamento" href="">Confirmar Pagamento</a>
+        </div>
+    </form>
+
+</section> 
+
+
+     </main>
+     </div>
+     <script src="/js/funcionalidades.js"></script>
+</body>
+</html>
