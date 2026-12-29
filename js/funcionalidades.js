@@ -85,25 +85,30 @@ const saveClient = (e) =>{
         telefone: document.getElementById('telefone').value
      }   
         createClient(client)
-        updateClient()
+        updateTable()
         fecharModal(form)
         
         
     }
 }
 
+const clearTable = ()=>{
+    const rows = document.querySelectorAll('#client-body tr')
+    rows.forEach(row => row.parentNode.removeChild(row))
+}
 
 const updateTable =() =>{
     const dbClient = readClient();
-    const lista = document.getElementById('client-body');
+    clearTable()
+    const lista = document.querySelector('#client-body');
 
-    lista.innerHtml= `
+    lista.innerHTML= `
      <tr>
             <td class="table-type">Nome</td>
             <td class="table-type">Telefone</td>
             <td class="table-type">Valor que deve</td>
         </tr>
-    `;
+    `
     dbClient.forEach((client)=>{
         const tr = document.createElement('tr');
         tr.innerHTML = `
@@ -122,3 +127,19 @@ updateTable()
 
 // eventos
 botaoSalvar.addEventListener('click',saveClient)
+
+//buscar cliente
+const onSearch = ()=>{
+    const input = document.querySelector('#busca');
+    const filter = input.value.toUpperCase()
+    const list = document.querySelectorAll("#client-body tr");
+
+    list.forEach((el)=>{
+        const text = el.textContent.toUpperCase()
+        el.style.display=text.includes(filter)? "":
+            "none";
+    })
+}
+
+document.querySelector('.busca').
+    addEventListener("input", onSearch)
