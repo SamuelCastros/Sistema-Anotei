@@ -51,17 +51,14 @@
 
         <!--Buscar produto-->
         <div class="search-container">
-            <form action="/buscar" method="get">
-                <label for="busca"></label>
                 <input 
+                class="busca"
                 type="text"
                 id="busca"
                 name="q"
                 placeholder="Buscar produto"
-                required
                 />
-                <button type="submit"></button>
-            </form>
+                
         </div>
 
 
@@ -69,31 +66,28 @@
             <div class="transactios-container">
                 <!--Tabela-->
                 <table>
-                    <tbody>
+                    <tbody class="product-body">
                          <tr>
                             <td class="table-type">Produto</td>
                             <td class="table-type">Preço</td>
                         </tr>
                         <tr>
-                            <td class="table-date"> <span>Açucar 1kg</span> </td>
-                            <td class="table-client"> <span>R$ 25,00</span> </td>
+                            
                         </tr>
                         <tr>
-                            <td class="table-date"> <span>Óleo de Soja</span> </td>
-                            <td class="table-client"><span>R$ 10,00</span></td>
-                            
+                          
                         </tr>
                     </tbody>
                 </table>
             </div>
         </section>
 
-  <!--Aqui é o modal que abre pós o clique para cadastrar clientes-->
+  <!--Aqui é o modal que abre pós o clique para cadastrar produtos-->
     <section id="cadastro" class="cadastro">
 
     <p class="cadastro-titulo">Cadastrar Produto</p>
 
-    <form class="cadastro-form" action="/enviar">
+    <form id="cadastro-form" class="cadastro-form" action="/enviar">
 
         <div class="campo">
             <label for="nomeProduto">Nome do Produto</label>
@@ -116,5 +110,6 @@
      </main>
      </div>
      <script src="/js/funcionalidades.js"></script>
+     <script src="/js/produtos.js"></script>
 </body>
 </html>
